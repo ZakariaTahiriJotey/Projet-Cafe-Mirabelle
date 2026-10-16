@@ -1,0 +1,151 @@
+* {
+    font-family: system-ui, "Segoe UI", Arial, Helvetica;
+    size: 1rem;
+    line-height: 1.5;
+    color: #222222;
+    box-sizing: border-box;
+    scroll-margin-top: 5rem;
+}
+
+*::before {
+    box-sizing: border-box;
+}
+
+*::after {
+    box-sizing: border-box;
+}
+
+header {
+    background-image: url(../img2/arthur-vs-kezess.jpeg);
+    background-size: cover;
+    background-position: center;
+    padding: 0.5rem 1rem;
+    height: 4.5rem;
+    inset: 0;
+    z-index: 100; /* passe au dessus des cartes car pos relative */
+}
+
+#accroche {
+    display: flex;
+    justify-content: center;
+    font-family: system-ui, Arial;
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 0.05em;
+    size: 1.5rem;
+    line-height: 1.2;
+    margin: 0;
+}
+
+main {
+    max-width: 45rem;
+    padding: 1rem;
+    size: 50%;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-size: 1.75rem;
+    color: #1f4068;
+}
+
+h3 {
+    font-size: 1.25rem;
+    color: #336699;
+}
+
+nav {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: space-evenly;
+    background-color: #e8eef5;
+    padding: 0.5rem 1rem;
+    background-color: white;
+    border: 1px #336699;
+    border-radius: 0.25rem;
+}
+
+nav a {
+    color: #0b5cad;
+    text-decoration: none;
+    }
+
+img {
+    display: block;
+    margin : 1rem;
+    border: 3px solid #336699;
+    margin: auto;
+    border-radius: 0.5rem;
+}
+
+.carte { /* 43 rem de large */
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    flex-grow: 0;
+    flex-shrink: 1;
+    min-block-size: 14rem;
+    background-color: white;
+    padding: 1rem 1.5rem;
+    border: 1px solid #c9d6e2;
+    border-radius: 0.5rem;
+    position: relative;
+}
+
+.carte > :first-child {
+    margin-top: 0;
+}
+
+.vedette {
+    border-left: 6px solid #336699;
+}
+
+.badge {
+    padding: 0.25rem 0.75rem;
+    background-color: #8b0000;
+    color: white;
+    font-size: 0.875rem;
+    border-radius: 1rem;
+    position: absolute;
+    right: 0.75rem;
+    top: 0.75rem;
+}
+
+ul {
+    display: inline-block;
+    padding: auto;
+    border-radius: 2rem;
+    margin-bottom: 2rem;
+    margin-right: 2rem;
+}
+
+li {
+    list-style: none;
+    padding: 0;
+}
+
+aside {
+    background-color: #336699;
+    padding: 1rem;
+    opacity: rgba(0,0,0,0.1);
+    margin-top: 2rem;
+    border-left: 4px solid #336699;
+}
+
+footer {
+    max-height: 10rem;
+    bottom: 0;
+    width: 100%;
+    height: 9rem;
+    background-color: #1f4068;
+    color: #f7f7f7;
+    text-align: center;
+    padding: 0.5rem 1rem;
+    margin: 0;
+}
+

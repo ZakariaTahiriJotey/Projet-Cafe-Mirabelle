@@ -1,0 +1,48 @@
+h1, h2, h3 {
+    font-family: "Bricolage Grotesque", "Nunito Sans", system-ui, "Segoe UI", Arial, sans-serif;
+    font-weight: 800;
+}
+
+p, a, label {
+    font-family: "Nunito Sans", system-ui, "Segoe UI", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+p {
+    font-weight: 400;
+}
+
+nav {
+    font-family: "Nunito Sans", system-ui, "Segoe UI", Arial, sans-serif;
+    font-weight: 600;
+}
+
+label {
+    font-weight: 700;
+}
+
+#salle {
+    height: 100%;
+    width: 40%;
+}
+
+a {
+    text-decoration: none;    
+}
+
+#presentation, footer {
+    background-color: #1f3d2e;
+}
+
+a, button {
+    color: #2f5d46;
+}
+
+html {
+    background-color: #eef2ec;
+}
+
+th {
+    background-color: #dfe9e0;
+}

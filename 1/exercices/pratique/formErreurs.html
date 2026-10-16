@@ -1,0 +1,31 @@
+<form action="connexion.php" method="get">
+
+    <h2>Connexion</h2>
+    <p>
+        <label for="identifiant">Identifiant</label> <!-- mauvais attribut -->
+        <input type="text" id="identifiant" name="login" placeholder="Identifiant"> <!-- pas de placeholder -->
+
+        <label for="mdp">Mot de passe</label> <!-- manque label -->
+        <input type="password" id="mdp" placeholder="Mot de passe">
+    </p>
+    <p>Vous êtes :</p>
+    <p>
+        <label for="etudiant">Étudiant</label>
+        <input type="radio" id="etudiant" name="statut1" value="etudiant">
+        <label for="enseignant">Enseignant</label>
+        <input type="radio" id="enseignant" name="statut1" value="enseignant"> <!-- mauvais nom pour radio -->
+    </p>
+    <p>
+        <label for="souvenir">Se souvenir de moi</label>
+        <input type="checkbox" id="souvenir" name="souvenir" value="oui">
+    </p>
+    <p>
+        <label for="message">Votre message</label>
+        <textarea id="message" name="commentaire"></textarea> <!-- pas d'id ni de balise fermante (2) -->
+    </p>
+
+    <button type="submit">Se connecter</button> <!-- pas de type -->
+
+</form>
+
+<!-- pas de balise p -->

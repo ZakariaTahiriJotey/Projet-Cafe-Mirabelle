@@ -1,0 +1,115 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, "Segoe UI", Arial, sans-serif;
+    line-height: 1.5;
+    color: #222222;
+    background-color: #f7f7f7;
+}
+
+/* ===== La page : une grille avec quatre zones ===== */
+.page {
+    display: grid;
+    grid-template-columns: 1fr 15rem;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "entete  entete"
+        "contenu lateral"
+        "pied    pied";
+    min-height: 100vh;
+}
+
+.entete  { grid-area: entete; }
+.contenu { grid-area: contenu; }
+.lateral { grid-area: lateral; }
+.pied    { grid-area: pied; }
+
+/* ===== En-tête : titre à gauche, menu à droite ===== */
+.entete {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    background-color: #1f4068;
+    color: #ffffff;
+}
+
+.entete h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.menu {
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu a {
+    color: #ffffff;
+}
+
+/* ===== Contenu : une grille de cartes qui s'adapte ===== */
+.contenu {
+    padding: 1rem;
+}
+
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+}
+
+/* ===== Chaque carte : une colonne flex ===== */
+.carte {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.5rem;
+    background-color: #ffffff;
+    border: 1px solid #c9d6e2;
+    border-radius: 0.5rem;
+}
+
+.carte h3 {
+    margin-top: 0;
+    color: #336699;
+}
+
+.bouton {
+    margin-top: auto;          /* le bouton est repoussé en bas de la carte */
+    align-self: flex-start;    /* sans être étiré sur toute la largeur */
+    padding: 0.5rem 1rem;
+    background-color: #336699;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 0.25rem;
+}
+
+/* ===== Zone latérale et pied de page ===== */
+.lateral {
+    padding: 1rem;
+    background-color: #e8eef5;
+}
+
+.lateral h2 {
+    margin-top: 0;
+    font-size: 1.25rem;
+}
+
+.pied {
+    padding: 1rem;
+    background-color: #222222;
+    color: #f7f7f7;
+    text-align: center;
+}
+
+.pied p {
+    margin: 0;
+}

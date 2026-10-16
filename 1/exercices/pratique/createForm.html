@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre principal -->
+    <title>Formulaire d'informations</title>
+</head>
+<body>
+    <!-- Premier titre -->
+    <h1>Formulaire de réservation</h1>
+    <main>
+        <!-- Formulaire -->
+        <form action="get">
+            <!-- Prénom -->
+            <p>
+                <label for="prenom">Votre prénom</label>
+                <input type="text" name="prenom" id="prenom" required>
+            </p>
+            <!-- E-mail -->
+            <p>
+                <label for="mail">Votre adresse mail</label>
+                <input type="email" name="mail" id="mail" required>
+            </p>
+            <!-- Date de réservation -->
+            <p>
+                <label for="date">La date de réservation</label>
+                <input type="date" name="date" id="date" required>
+            </p>
+            <!-- Nombre de personnes -->
+            <p>
+                <label for="nombre">Nombre de personnes</label>
+                <input type="number" name="nombre" id="nombre" min="1" required>
+            </p>
+            <!-- Choix du créneau -->
+            <p>
+                <h2>Choisissez votre créneau</h2>
+                <fieldset>
+                    <label for="matin">Créneau Matin</label>
+                    <input type="radio" name="creneau" id="matin" required>
+                    <label for="apresmidi">Créneau Après-Midi</label>
+                    <input type="radio" name="creneau" id="apresmidi" required>
+                    <label for="soir">Créneau Soir</label>
+                    <input type="radio" name="creneau" id="soir" required>
+                </fieldset>
+            </p>
+            <!-- Choix des équipements -->
+            <p>
+                <h2>Equipements</h2>
+                <fieldset>
+                    <label for="projecteur">Projecteur</label>
+                    <input type="checkbox" name="projecteur" id="projecteur">
+                    <label for="tableau">Tableau Blanc</label>
+                    <input type="checkbox" name="tableau" id="tableau">
+                    <label for="prises">Prises électriques</label>
+                    <input type="checkbox" name="prises" id="prises">
+                    <label for="autre">Autre : </label>
+                    <input type="text" name="autre" id="autre">
+                </fieldset>
+            </p>
+            <!-- Un avis -->
+            <p>
+                <label for="commentaire">Un commentaire ?</label>
+                <input type="textarea" name="commentaire" id="commentaire">
+            </p>
+            <!-- Règles -->
+            <p>
+                <label for="regles">J'accepte le règlement intérieur</label>
+                <input type="radio" name="regles" id="regles required">
+            </p>
+            <button>Envoyer le formulaire</button>
+        </form>
+    </main>
+</body>
+</html>
