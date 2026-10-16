@@ -1,6 +1,29 @@
+header, #reserver, aside {
+    background-color: #ffffff;
+}
+
+header, nav > ol {
+    font-size: 1.5rem;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    margin-left: 10rem;
+    height: 8rem;
+} 
+
+nav > ol {
+    display: flex;
+    padding: 5rem;
+    margin-left: 70rem;
+    letter-spacing: 0.1rem;
+    font-weight: 800;
+}
+
+
 h1, h2, h3 {
     font-family: "Bricolage Grotesque", "Nunito Sans", system-ui, "Segoe UI", Arial, sans-serif;
     font-weight: 800;
+    color: #1f3d2e;
 }
 
 p, a, label {
@@ -11,6 +34,7 @@ p, a, label {
 
 p {
     font-weight: 400;
+    color: #1d2a22;
 }
 
 nav {
@@ -20,11 +44,6 @@ nav {
 
 label {
     font-weight: 700;
-}
-
-#salle {
-    height: 100%;
-    width: 40%;
 }
 
 a {
@@ -39,10 +58,112 @@ a, button {
     color: #2f5d46;
 }
 
-html {
+th {
+    background-color: #dfe9e0;
+}
+
+tr, label {
+    color: #1d2a22;
+}
+
+#horaires, #carte, #reserver {
+    background-color: white;
+}
+
+#galerie, #histoire {
     background-color: #eef2ec;
 }
 
-th {
-    background-color: #dfe9e0;
+#sec {
+    color: #4d5f53;
+}
+
+#surtitre {
+    margin: 10rem 13rem 0 4rem;
+}
+
+#h1 {
+    color: white;
+    font-size: 6rem;
+    margin: 1rem 13rem 0 4rem;
+    gap
+}
+
+#p1 {
+    color: #dfe9e0;
+    font-size: 2rem;
+    margin: 1rem 13rem 0 4rem;
+}
+
+input, select, textarea {
+    border: 0.15rem solid #7d9283;
+    border-radius: 0.3rem;
+}
+
+#surtitre, #footerlink, #titre2 {
+    color: #f0c766;
+}
+
+#pfooter {
+    color: #b9c8bb;
+}
+
+#telmail {
+    color: white;
+}
+
+li {
+    list-style: none;
+}
+
+#btn-reserver {
+    display: inline-block;
+    font-size: 2rem;
+    letter-spacing: 0.01rem;
+    padding: 1.5rem 2rem;
+    background-color: #e0a82e;
+    color: #1d2a22;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    border: none;
+    border-radius: 99rem;
+    margin: 3rem 0.1rem 0 4rem;
+}
+
+#btn-carte {
+    display: inline-block;
+    font-size: 2rem;
+    letter-spacing: 0.01rem;
+    padding: 1.5rem 2rem;
+    background-color: #1f3d2e;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    border: 0.2rem solid white;
+    border-radius: 99rem;
+    margin: 3rem 1rem 0 3rem;
+}
+
+#presentation {
+    display: flex;
+    align-items: start;
+    flex-flow: column wrap;
+    max-width: 100%;
+    height: 70rem;
+}
+
+section#presentation > #art {
+    display: flex;
+    flex-flow: row wrap;
+    max-width: 50%;
+}
+
+section#presentation > #salle {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: end;
+    height: 100%;
+    width: 50%;
 }

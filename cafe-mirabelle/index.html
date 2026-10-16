@@ -11,11 +11,11 @@
 </head>
 <body>
     <header id="haut">
-        <h1>Café Mirabelle</h1>
-        <nav id="navigation">
-            <a href="#main">Aller au contenu</a>
+        <h1 id="logo">Café Mirabelle</h1>
+        <nav id="navigation" aria-label="Fil">
+            <a href="#main" hidden>Aller au contenu</a>
             <ol>
-                <li><a href="#haut">Accueil</a></li>
+                <li><a href="#haut" aria-current="page">Accueil</a></li>
                 <li><a href="#carte">La carte</a></li>
                 <li><a href="#infos">Infos pratiques</a></li>
                 <li><a href="#reserver">Réserver</a></li>
@@ -24,19 +24,21 @@
     </header>
     <main id="main">
         <section id="presentation">
-            <h2>Café de quartier · fait maison</h2>
-            <h1>Un café, un gâteau, et le temps de souffler.</h1>
-            <p>Pâtisseries du jour, boissons chaudes et petite restauration, tout au long de la semaine.</p>
-            <a href="#reserver">Réserver une table</a>
-            <a href="#carte">Voir la carte</a>
+            <article id="art">
+                <h2 id="surtitre">Café de quartier · fait maison</h2>
+                <h1 id="h1">Un café, un gâteau, et le temps de souffler.</h1>
+                <p id="p1">Pâtisseries du jour, boissons chaudes et petite restauration, tout au long de la semaine.</p>
+                <a id="btn-reserver" href="#reserver">Réserver une table</a>
+                <a id="btn-carte" href="#carte">Voir la carte</a>
+            </article>
             <img id="salle" src="../cafe-mirabelle/images/hero-salle-1200.jpg" alt="La salle du café, ses tables rondes en bois et ses suspensions jaunes">
         </section>
-        <section>
+        <section id="histoire">
             <h2>Notre Histoire</h2>
             <p>Le Café Mirabelle est né d'une envie simple : offrir un endroit chaleureux où l'on se retrouve entre voisins.</p>
             <p>Nos gâteaux sont préparés chaque matin avec des produits de saison.</p>
         </section>
-        <section>
+        <section id="horaires">
             <h2>Horaires</h2>
             <ol>
                 <li><p>Lundi - Vendredi : 8h - 18h</p></li>
@@ -44,19 +46,21 @@
                 <li><p>Dimanche : 9h - 13h</p></li>
             </ol>
             <address>
-                <p>12 rue de l'Exemple</p>
-                <p>00000 Ville</p>
+                <p id="sec">12 rue de l'Exemple</p>
+                <p id="sec">00000 Ville</p>
             </address>
         </section>
         <section id="carte">
             <h2>La carte</h2>
-            <legend>Boissons et pâtisseries (exemple de prix)</legend>
+            <legend id="sec">Boissons et pâtisseries (exemple de prix)</legend>
             <table>
-                <tr>
-                    <th>Produit</th>
-                    <th>Catégorie</th>
-                    <th>Prix</th>
-                </tr>
+                <div id="divcarte">
+                    <tr>
+                        <th>Produit</th>
+                        <th>Catégorie</th>
+                        <th>Prix</th>
+                    </tr>
+                </div>
                 <tr>
                     <td>Espresso</td>
                     <td>Boisson chaude</td>
@@ -79,7 +83,7 @@
                 </tr>
             </table>
         </section>
-        <section>
+        <section id="galerie">
             <h2>Galerie</h2>
             <ul>
                 <li></li><img src="../cafe-mirabelle/images/galerie-espresso-800.jpg" alt="Un espresso dans une tasse blanche, sur une soucoupe"></li>
@@ -92,7 +96,7 @@
         </section>
         <section id="reserver">
             <h2>Réserver une table</h2>
-            <p>Les champs marqués d'une étoile sont obligatoires.</p>
+            <p id="sec">Les champs marqués d'une étoile sont obligatoires.</p>
             <form action="#" method="post">
                 <div>
                     <label for="nom">Nom *</label>
@@ -129,29 +133,30 @@
     </main>
     <footer>
         <section>
-            <p>Café Mirabelle · Café de quartier, fait maison.</p>
+            <p id="p1">Café Mirabelle</p>
+            <p id="pfooter">Café de quartier, fait maison.</p>
             <img src="../cafe-mirabelle/images/facade-800.jpg" alt="La façade du café, avec son auvent vert et blanc">
         </section>
         <section id="infos">
-            <h2>Infos pratiques</h2>
-            <p>12 rue de l'Exemple, 00000 Ville</p>
-            <p><a href="tel:+33000000000">Téléphone : 00 00 00 00 00</a></p>
-            <p><a href="mailto:contact@example.com">E-mail : contact@example.com</a></p>
-            <p>Accès : bus ligne 12, arrêt « Place du Parc ». Arceaux à vélo devant le café.</p>
+            <h2 id="titre2">Infos pratiques</h2>
+            <p id="pfooter">12 rue de l'Exemple, 00000 Ville</p>
+            <p><a id="telmail" href="tel:+33000000000">Téléphone : 00 00 00 00 00</a></p>
+            <p><a id="telmail" href="mailto:contact@example.com">E-mail : contact@example.com</a></p>
+            <p id="pfooter">Accès : bus ligne 12, arrêt « Place du Parc ». Arceaux à vélo devant le café.</p>
         </section>
         <section>
-            <h2>Horaires</h2>
+            <h2 id="titre2">Horaires</h2>
             <ol>
-                <li><p>Lundi - Vendredi : 8h - 18h</p></li>
-                <li><p>Samedi : 9h - 19h</p></li>
-                <li><p>Dimanche : 9h - 13h</p></li>
+                <li><p id="pfooter">Lundi - Vendredi : 8h - 18h</p></li>
+                <li><p id="pfooter">Samedi : 9h - 19h</p></li>
+                <li><p id="pfooter">Dimanche : 9h - 13h</p></li>
             </ol>
         </section>
         <section>
-            <h2>Nous trouver</h2>
+            <h2 id="titre2">Nous trouver</h2>
             <img src="../cafe-mirabelle/images/plan-800.jpg" alt="Le plan du quartier, avec le café rue de l'Exemple et un arrêt de bus">
         </section>
-        <p>© 2026 Café Mirabelle · <a href="mentions-legales.html">Mentions légales</a> · <a href="#haut">Retour en haut</a></p>
+        <p id="pfooter">© 2026 Café Mirabelle  <a id="footerlink" href="mentions-legales.html">Mentions légales</a>  <a id="footerlink" href="#haut">Retour en haut</a></p>
     </footer>
 </body>
 </html>
